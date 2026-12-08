@@ -85,6 +85,20 @@ Employment type: Internship
 
 ## Projects
 
+### Multi-Agent LinkedIn Content Engine
+
+Independent Project | Nov 2026 - Nov 2026
+
+- Architected an autonomous multi-agent content pipeline using Python and Google Gemini LLM, decoupling ingestion, semantic relevance ranking, and copywriting into specialized agents with JSON state checkpointing
+- Implemented state-recovery and error-handling workflows to ensure idempotent execution and automated publication across pipeline stages
+
+### Serverless Email Outreach & HITL Automation
+
+Independent Project | Oct 2026 - Oct 2026
+
+- Engineered an event-driven serverless backend on Cloudflare Workers and D1 SQL to orchestrate multi-stage email follow-ups (3/5/7-day intervals) with cron-based thread tracking and automated reply-detection cancellation
+- Integrated Google Workspace OAuth 2.0 and Telegram Bot webhooks with least-privilege scopes, HMAC secret verification, and a Human-in-the-Loop (HITL) review flow to validate drafts before outbound dispatch
+
 ### De(Noise)
 
 Seasons Of Code — Institute Technical Council | June 2022 - July 2022
@@ -118,6 +132,6 @@ Aug 2023 - May 2025
 ## Technical Skills
 
 - **Programming & Software:** C, C++, Rust, Python, Java, JavaScript/TypeScript, Embedded Linux, Linux Systems, GitHub, Podman/Docker, Data Structures & Algorithms
-- **Development:** ReactJS, Angular, Express, Node, SQL, Claude, Cloud, Codex, Gemini, FastAPI
+- **Development:** ReactJS, Angular, Express, Node, SQL, Claude, Cloud, Cloudflare Workers, D1 SQL, Codex, Gemini, FastAPI, OAuth 2.0
 - **ML Libraries:** Scikit-Learn, NumPy, Pandas, Keras, Matplotlib, PyTorch, TensorFlow, NLTK
 - **GenAI Frameworks:** Agentic AI, LangChain/LangGraph, MLOps, Embeddings, Prompt Engineering
